@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Get help in Discord
+    url: https://discord.gg/zKwEgNU6gR
+    about: Ask a question or contact staff privately for account and security concerns.
+  - name: Open Verse Ledger
+    url: https://verse-ledger.app
+    about: Use the website without installing or running this repository.

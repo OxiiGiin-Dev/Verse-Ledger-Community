@@ -1,0 +1,55 @@
+name: Report a bug
+description: Tell us what went wrong while using Verse Ledger.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Verse Ledger. This report will be public.
+        Do not include passwords, recovery codes, tokens, API keys, backups or private crew records.
+        For account or security help, contact [Discord staff](https://discord.gg/zKwEgNU6gR) privately.
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where did this happen?
+      options:
+        - Live website (verse-ledger.app)
+        - Dev preview (dev.verse-ledger.pages.dev)
+        - Locally running copy
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Tab or form
+      placeholder: For example, Freight storage or a new Mining run
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you click or enter before the problem appeared? Use example data.
+      placeholder: |
+        1. Open…
+        2. Choose…
+        3. The problem appears when…
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual result
+      description: Describe what you expected, what happened instead and any error message.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: For example, Chrome on Windows 11
+  - type: textarea
+    id: context
+    attributes:
+      label: Screenshots or other context (optional)
+      description: Hide personal information, recovery codes and private records before attaching anything.

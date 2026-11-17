@@ -1,0 +1,33 @@
+name: Suggest an improvement
+description: Share a player workflow or feature you would like to improve.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This suggestion will be public. Use example data and leave private account or crew details out.
+        For troubleshooting, use the bug-report form or [Discord support](https://discord.gg/zKwEgNU6gR).
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      description: Describe the player task and which part of Verse Ledger it involves.
+    validations:
+      required: true
+  - type: textarea
+    id: friction
+    attributes:
+      label: What makes that difficult today?
+      description: An example of the current workflow helps explain the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Your suggested improvement
+      description: Describe what you would like to see and how it would help.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or extra context (optional)
