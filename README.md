@@ -37,7 +37,7 @@ See the [player guide](docs/PLAYER-GUIDE.md) for first-run workflows, account re
 | **Freight** | See stored goods by location, plan ship loads, move stock and record sales. |
 | **Mining** | Log extraction, follow refinery jobs and confirmed collections, and browse the Ore Atlas. |
 | **Trading** | Record purchases and sales, track remaining stock and compare reported buying and selling prices. |
-| **Services** | Find or post work, manage agreements and record payments separately from completion. |
+| **Services** | Find or post work and track offers, agreements and job completion. |
 | **Community** | Coordinate crews and organizations, handle invitations and match inventory to private supply orders. |
 | **Performance** | Review recorded totals, history, expenses and sessions, and compare activity over time. |
 | **Codex** | Browse and compare ships, resources and equipment; respond to contribution requests, suggest corrections and submit photos. |
