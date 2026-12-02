@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Get help in Discord
+  - name: Get help in the Verse Ledger Discord
     url: https://discord.gg/zKwEgNU6gR
-    about: Ask a question or contact staff privately for account and security concerns.
+    about: Ask for help or speak with staff privately about account and security concerns.
+  - name: Read the developer guide
+    url: https://github.com/OxiiGiin-Dev/Verse-Ledger-Community/blob/main/docs/DEVELOPER-GUIDE.md
+    about: See how the workspaces and records connect before opening a report.
   - name: Open Verse Ledger
-    url: https://verse-ledger.app
-    about: Use the website without installing or running this repository.
+    url: https://verse-ledger.app/
+    about: Use the live Star Citizen operations ledger in your browser.

@@ -1,55 +1,48 @@
 name: Report a bug
-description: Tell us what went wrong while using Verse Ledger.
+description: Report unexpected behavior on the live Verse Ledger website.
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve Verse Ledger. This report will be public.
-        Do not include passwords, recovery codes, tokens, API keys, backups or private crew records.
-        For account or security help, contact [Discord staff](https://discord.gg/zKwEgNU6gR) privately.
-  - type: dropdown
-    id: environment
-    attributes:
-      label: Where did this happen?
-      options:
-        - Live website (verse-ledger.app)
-        - Dev preview (dev.verse-ledger.pages.dev)
-        - Locally running copy
-        - Not sure
-    validations:
-      required: true
+        This report is public. Use fictional data and crop or redact screenshots.
+        Keep account details, credentials, verification links, exports, and private records out of the report.
+        For account or security help, ask [Verse Ledger Discord](https://discord.gg/zKwEgNU6gR) staff for a private conversation.
   - type: input
     id: area
     attributes:
-      label: Tab or form
-      placeholder: For example, Freight storage or a new Mining run
+      label: Workspace or screen
+      placeholder: For example, Freight Elevator or Crew Payments
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: Steps to reproduce
-      description: What did you click or enter before the problem appeared? Use example data.
+      description: List the actions in order and use example data.
       placeholder: |
-        1. Open…
-        2. Choose…
-        3. The problem appears when…
+        1. Open …
+        2. Choose …
+        3. The behavior appears when …
     validations:
       required: true
   - type: textarea
     id: outcome
     attributes:
-      label: Expected and actual result
-      description: Describe what you expected, what happened instead and any error message.
+      label: Expected and observed result
+      description: Include any visible error text and remove private details.
     validations:
       required: true
   - type: input
+    id: game_build
+    attributes:
+      label: Star Citizen build (optional)
+      placeholder: For example, the LIVE or PTU version shown in the run
+  - type: input
     id: browser
     attributes:
-      label: Browser and operating system
-      placeholder: For example, Chrome on Windows 11
+      label: Browser and device (optional)
+      placeholder: For example, Safari on iPhone
   - type: textarea
     id: context
     attributes:
-      label: Screenshots or other context (optional)
-      description: Hide personal information, recovery codes and private records before attaching anything.
+      label: Redacted screenshots or other context (optional)

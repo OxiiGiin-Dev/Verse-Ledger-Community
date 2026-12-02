@@ -1,34 +1,19 @@
-# Support & feedback
+# Support and feedback
 
-[Open Verse Ledger](https://verse-ledger.app) · [Player guide](docs/PLAYER-GUIDE.md) · [Back to the project](README.md)
+[Open Verse Ledger](https://verse-ledger.app/) · [Player guide](docs/PLAYER-GUIDE.md) · [Developer guide](docs/DEVELOPER-GUIDE.md)
 
 ## Get help
 
-Use the [Verse Ledger Discord](https://discord.gg/zKwEgNU6gR) for account help, questions and troubleshooting. Public support uses Discord.
-
-The website also includes **Settings → Help & community**, with guidance, troubleshooting and What's New.
+Join the [Verse Ledger Discord](https://discord.gg/zKwEgNU6gR) for questions and troubleshooting. For account access, private records, or a security concern, ask staff for a private conversation.
 
 ## Report a bug
 
-Use the [bug-report form](https://github.com/OxiiGiin-Dev/Verse-Ledger-Community/issues/new?template=bug_report.yml). Please include:
+Use the [bug report form](https://github.com/OxiiGiin-Dev/Verse-Ledger-Community/issues/new?template=bug_report.yml). Include the module or screen, the steps that reproduce the behavior, what you expected, and what you observed. Add your browser, device, and game build when relevant.
 
-- Which tab or form you were using, and whether you were on live or the dev preview.
-- The steps that led to the problem, what you expected and what happened.
-- Your browser and operating system, if known.
-- An optional screenshot with account details and other players' private information hidden.
+For cargo quantities, prices, or payouts, a small fictional example with units usually gives enough context. Crop screenshots to the relevant controls and redact account names, emails, and private records. Keep credentials, verification links, backups, and API keys out of public reports.
 
-Submitting a GitHub report requires a GitHub account. You can also ask for help in Discord.
+If you are unsure whether a save, transfer, or payout was recorded, refresh the original record and check its history before submitting the action again. Include the visible error text in your report.
 
-If a save, cargo movement or payment record is unconfirmed, inspect the current record and receipt before trying a different action. Include the message shown by the app in your report.
+## Suggest a change
 
-## Suggest an improvement
-
-Use the [feature-request form](https://github.com/OxiiGiin-Dev/Verse-Ledger-Community/issues/new?template=feature_request.yml). Describe the task you want to complete, where the current workflow slows you down and an example of how an improvement would help.
-
-## Keep sensitive reports private
-
-GitHub issues and public Discord channels can be read by other people. Never post passwords, recovery codes, sign-in links or tokens, API keys, full backups, or private crew and organization records.
-
-For an account-security concern, contact Discord staff and ask for a private conversation before sharing details. Do not publish exploit instructions in a public issue. Staff do not need your password or recovery codes.
-
-[Privacy Policy](https://verse-ledger.app/privacy-policy) · [Terms of Service](https://verse-ledger.app/terms-of-service)
+Use the [feature request form](https://github.com/OxiiGiin-Dev/Verse-Ledger-Community/issues/new?template=feature_request.yml). Describe the player task, where it slows down, and the result you want. If an existing workflow gets you partway there, name the screen or action you used.
