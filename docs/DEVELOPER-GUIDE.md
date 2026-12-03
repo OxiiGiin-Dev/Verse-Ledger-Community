@@ -15,12 +15,12 @@ flowchart LR
     Freight --> Sale[Trade Hub sale]
     Run --> Crew[Crew operation]
     Sale --> Crew
-    Run --> Findings[Community Database]
+    Run --> Findings[Salvage or Mining Data]
 ```
 
-A saved ship gives a run or freight movement a vessel and capacity. A run records the activity and recovered material. Stored freight represents cargo at a location, with quantity and container size. A refinery order can turn raw material into output that the player collects and stores. A Trade Hub sale records what the player sold and what it earned. Crew operations can bring those records and manual entries together for expense reimbursement and payouts.
+A saved ship gives a run or freight movement a vessel and capacity. A run records the activity and recovered material. Stored freight represents cargo at a location, with quantity and container size. Players record a refinery order using the in-game terminal's method, fee, duration, and quoted output, then record collection when the job finishes. A Trade Hub sale records what the player sold and what it earned. Crew operations can bring those records and manual entries together for expense reimbursement and payouts.
 
-A completed run can also contribute a finding to the Community Database. The sharing controls in the app govern which findings are published. A community finding describes a reported observation, such as a wreck yield or a mineral scan.
+A completed run can contribute a finding to its career's **Data** section. **Salvage Data** covers target ships and recovered cargo, weapons, and components. **Mining Data** covers ore and gem yields and rock scans. **Refinery Data** separately shows station yield reports by game build. Players use the app's sharing controls to publish their observations.
 
 ## Reading the ledger
 

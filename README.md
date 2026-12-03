@@ -16,14 +16,13 @@ This is the public documentation and feedback repository for Verse Ledger V2. Th
 | --- | --- |
 | **Command Deck** | Resume active runs and review freight, refinery pickups, recorded results, and crew balances. |
 | **Hangar** | Track ships, fitted components, locations, and cargo capacities. Select saved vessels when logging runs or moving freight. |
-| **Salvage and Mining** | Log recovery or extraction, expenses, and crew. Mining also supports rock scans. |
-| **Refinery and Freight Elevator** | Compare refining returns, track work orders, collect output, and manage stored or in-transit cargo. |
+| **Salvage and Mining** | Log recovery, extraction, expenses, and crew. Each module has a **Data** section for personal and community findings, including Mining rock scans. |
+| **Refinery and Freight Elevator** | Record in-game work orders, browse station yield reports in **Refinery Data**, and manage stored or in-transit cargo. |
 | **Trade Hub** | Compare terminal quotes, find buyers for stored cargo, and record sales at actual prices. |
 | **Crew** | Maintain a roster, track shared costs and payouts, and copy Discord-ready operation recaps. |
-| **Database** | Browse shared Salvage and Mining findings and review your own findings. |
 | **Settings** | Manage account preferences, backup and restore, and the Patch & Wipe Archive. |
 
-The header includes **Quick Log** for cargo, expenses, and payments and **Global Search** for ships, runs, and stored freight. Press **Ctrl+K** or **Cmd+K** to open search.
+Press **Ctrl+K** or **Cmd+K** to open **Global Search** and find ships, runs, and stored freight.
 
 ## Start here
 

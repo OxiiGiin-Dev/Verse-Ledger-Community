@@ -12,16 +12,17 @@
 
 | I want to… | Where to go |
 | --- | --- |
-| Add cargo, an expense, or a payout while playing | **Quick Log** in the header. Open the original record when you have more details to add. |
 | Find a ship, run, or crate | **Global Search** in the header. Press **Ctrl+K** or **Cmd+K**. |
+| Record a refinery job | **Refinery → New work order**. Copy the in-game terminal's method, fee, processing time, and quoted output. |
 | Pick up a refinery batch | **Refinery** work orders or the pickup section on the **Command Deck**. |
+| Check station yield bonuses and penalties | **Refinery → Refinery Data**. Browse player reports by game build and station. |
 | Check cargo by station | **Freight Elevator** and its location filter. |
 | Compare quotes for stored cargo | **Trade Hub → Sell My Freight Stock**. |
 | Correct a supported adjustment or payment status | Look for **Undo** in the relevant Freight, Trade, or Crew history. |
 | Share what a crew operation earned | Open **Crew → Operations**, select the operation, and open its Discord recap. |
 | Review older work or archive ships and freight after a wipe | **Settings → Data Backup & Reset → Patch & Wipe Archive**. History can be filtered by game build. |
 | Export or restore a backup | **Settings → Data Backup & Reset**. Review the import preview before applying a backup. |
-| Browse or publish a finding | **Database**. Use **Community Findings** to browse and **My Findings** to review your own observations and sharing controls. |
+| Browse or publish a finding | **Salvage → Data** for wreck yields and recovered items. **Mining → Data** for ore, gems, and rock scans. Open **My Findings** to review and share your own observations. |
 
 ## Recording prices and transfers
 
